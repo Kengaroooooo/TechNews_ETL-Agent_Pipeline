@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-12T15:36:35Z",
+ "checked_at": "2026-12-13T14:27:34Z",
  "sources": [
   {
    "name": "EE Times",
@@ -7,7 +7,7 @@
    "url": "https://www.eetimes.com/feed/",
    "status": 200,
    "entries": 10,
-   "ms": 292
+   "ms": 149
   },
   {
    "name": "Light Reading",
@@ -15,14 +15,14 @@
    "url": "https://www.lightreading.com/rss.xml",
    "status": 200,
    "entries": 50,
-   "ms": 399
+   "ms": 345
   },
   {
    "name": "Fierce Network",
    "kind": "rss",
    "url": "https://www.fierce-network.com/rss/xml",
    "status": 403,
-   "ms": 54
+   "ms": 39
   },
   {
    "name": "TrendForce",
@@ -30,49 +30,49 @@
    "url": "https://www.trendforce.com/news/feed/",
    "status": 200,
    "entries": 20,
-   "ms": 838
+   "ms": 1256
   },
   {
    "name": "SEMI",
    "kind": "probe-only",
    "url": "https://www.semi.org/en/news-media-press",
    "status": 403,
-   "ms": 96
+   "ms": 51
   },
   {
    "name": "LightCounting",
    "kind": "probe-only",
    "url": "https://www.lightcounting.com/newsletters",
    "status": 200,
-   "ms": 324
+   "ms": 180
   },
   {
    "name": "Yole Group",
    "kind": "probe-only",
    "url": "https://www.yolegroup.com/articles/",
    "status": 202,
-   "ms": 347
+   "ms": 197
   },
   {
    "name": "IEEE 802.3",
    "kind": "probe-only",
    "url": "https://www.ieee802.org/3/",
    "status": 200,
-   "ms": 403
+   "ms": 129
   },
   {
    "name": "StockAnalysis",
    "kind": "probe-only",
    "url": "https://stockanalysis.com/stocks/nvda/transcripts/",
    "status": 200,
-   "ms": 160
+   "ms": 109
   },
   {
    "name": "Vast.ai API",
    "kind": "api",
    "url": "https://console.vast.ai/api/v0/bundles/",
    "status": 200,
-   "ms": 600
+   "ms": 93
   }
  ]
 }
